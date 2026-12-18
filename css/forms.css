@@ -1,0 +1,128 @@
+/* Task form layout */
+
+.form-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.task-form {
+    display: grid;
+    gap: 22px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    min-width: 0;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.required {
+    color: #dc2626;
+}
+
+.field-hint {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.task-form textarea {
+    min-height: 120px;
+}
+
+.task-form fieldset {
+    margin: 0;
+    min-width: 0;
+}
+
+
+/* Requirements */
+
+.requirements-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.requirement-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 0;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.requirement-option:hover {
+    background: #eff6ff;
+    border-color: #93c5fd;
+}
+
+.requirement-option:has(input:checked) {
+    background: #dbeafe;
+    border-color: #60a5fa;
+    color: #1d4ed8;
+}
+
+.requirement-option input {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    accent-color: var(--primary);
+}
+
+
+/* Form actions */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.form-actions button,
+.form-actions .btn {
+    min-width: 120px;
+}
+
+
+/* Responsive design */
+
+@media (max-width: 750px) {
+
+    .requirements-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+
+    .form-grid,
+    .requirements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions button,
+    .form-actions .btn {
+        width: 100%;
+    }
+}

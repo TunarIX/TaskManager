@@ -1,0 +1,17 @@
+# Private configuration
+db.php
+.env
+.env.*
+taskmanager-local-private/
+taskmanager-private/
+
+# Logs and backups
+*.log
+*.bak
+*.zip
+*_old.sql
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,151 @@
+/* Page containers */
+
+.detail-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.delete-container {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+/* Task information */
+
+.task-details {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    overflow-wrap: anywhere;
+}
+
+.task-details p {
+    margin: 8px 0;
+}
+
+
+/* Delete confirmation */
+
+.danger-panel {
+    border-top: 4px solid var(--danger);
+}
+
+.warning-box {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    padding: 16px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.page-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+
+/* Status badges */
+
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-in-progress {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status-completed {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-cancelled {
+    background: #e2e8f0;
+    color: #475569;
+}
+
+.status-created {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+
+/* Statistics page */
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.chart-container {
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.chart-container h3 {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.chart-wrapper {
+    position: relative;
+    height: 320px;
+}
+
+.chart-wide {
+    grid-column: 1 / -1;
+}
+
+.chart-container details {
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+.chart-container summary {
+    color: var(--primary);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.chart-container details table {
+    margin-top: 15px;
+}
+
+
+/* Responsive design */
+
+@media (max-width: 850px) {
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-wrapper {
+        height: 300px;
+    }
+}
+
+@media (max-width: 500px) {
+    .page-actions {
+        flex-direction: column;
+    }
+
+    .page-actions .btn,
+    .page-actions button {
+        width: 100%;
+    }
+
+    .chart-wrapper {
+        height: 280px;
+    }
+}

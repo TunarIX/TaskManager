@@ -1,0 +1,19 @@
+Technical Report — Back-End Task Manager
+
+The Task Manager is a single-user web application developed using PHP, MySQL, HTML5, CSS and JavaScript.
+The application follows an object-oriented approach, with separate PHP classes for tasks, categories, priorities, statuses, requirements and reporting.
+The relational database consists of seven tables connected through primary and foreign keys.
+A many-to-many relationship between tasks and requirements is implemented using a junction table.
+All CRUD operations are performed on the server using PHP and PDO.
+Prepared statements protect database queries against SQL injection.
+Server-side input validation and HTML output escaping improve application security.
+PHP sessions and CSRF tokens are used to protect form submissions and manage feedback messages.
+Database transactions ensure consistency between task operations and status history records.
+A dedicated database user is used instead of the root account, and database credentials are stored outside the public web directory.
+Searching, filtering, sorting and statistical calculations are handled by PHP and SQL.
+Chart.js visualizes statistical datasets generated from database queries.
+Additional features include task status history, overdue and upcoming tasks, completion tracking and CSV export.
+The interface uses CSS Grid and Flexbox to provide a responsive layout.
+The application was tested locally and successfully deployed on Alwaysdata.
+
+Public URL: https://tunarix.alwaysdata.net/taskmanager/index.php
